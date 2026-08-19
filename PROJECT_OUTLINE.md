@@ -119,12 +119,12 @@ grain: rainfall, climatology, SPI, status, temp, humidity) related to
 (continuous Jan 1991-Dec 2026 calendar with a sortable `YearMonth` key).
 
 **Pipeline scripts:**
-- `fetch_district_boundaries.py` — pulls ADM1 polygons from geoBoundaries
-- `chirps_extract.py` — Earth Engine extraction, daily district-level rainfall
-- `chirps_to_monthly.py` — cleans/aggregates the raw Earth Engine export
-- `nasa_power_extract.py` — pulls and parses NASA POWER temp/humidity/rainfall
-- `spi_calculator.py` — core anomaly/SPI/flagging logic
-- `merge_context.py` — joins anomaly output with NASA POWER context
+- `fetch_district_boundaries.py`: pulls ADM1 polygons from geoBoundaries
+- `chirps_extract.py`: Earth Engine extraction, daily district-level rainfall
+- `chirps_to_monthly.py`: cleans/aggregates the raw Earth Engine export
+- `nasa_power_extract.py`: pulls and parses NASA POWER temp/humidity/rainfall
+- `spi_calculator.py`: core anomaly/SPI/flagging logic
+- `merge_context.py`: joins anomaly output with NASA POWER context
 
 ## 6. Implementation Notes (issues encountered & resolved)
 
