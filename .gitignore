@@ -1,0 +1,23 @@
+# Data files — these are large and regenerable via the pipeline scripts,
+# not something that belongs in version control
+*.csv
+*.geojson
+
+# Power BI files can also get large; track separately or via Git LFS if needed
+*.pbix
+
+# Earth Engine credentials — never commit auth tokens
+.config/
+*credentials*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
