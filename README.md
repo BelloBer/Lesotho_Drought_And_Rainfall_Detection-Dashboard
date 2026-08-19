@@ -88,5 +88,5 @@ cadence).
   low-lying districts can occasionally show identical temperature/humidity
   readings — expected, not a bug.
 - SPI scores with |SPI| > ~3 should be treated with caution and
-  cross-checked against `clim_std` — very low-variance months can produce
+  cross-checked against `clim_std`; very low-variance months can produce
   inflated scores that don't reflect real conditions.
